@@ -28,7 +28,7 @@
     "check": "npm test && npm run typecheck && npm run build"
   },
   "dependencies": {
-    "convex": "^1.42.1",
+    "convex": "^1.48.0",
     "next": "^16.2.11",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
